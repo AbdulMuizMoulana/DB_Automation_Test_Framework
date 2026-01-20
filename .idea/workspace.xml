@@ -5,38 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="45b9cd2a-16d9-4937-a877-6bb38d6186f1" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/DB_Automation_Framework.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/configurations/.env" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/conftest.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pytest.ini" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/sql/validations/customer_count.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/sql/validations/customer_duplicate_email.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/sql/validations/customer_null_check.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/sql/validations/payment_orphan_customer.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/db/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/db/db_connections.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/db/query_runner.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/fixtures/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/fixtures/db_fixtures.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/utils/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/utils/assertions.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/utils/config_reader.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/utils/loggers.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_count.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_duplicates.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_mismatch.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_nulls.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_orphan.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_regressions/test_customer_table.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_regressions/test_payment_table.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -74,7 +43,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "main",
     "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
   },
   "keyToStringList": {
