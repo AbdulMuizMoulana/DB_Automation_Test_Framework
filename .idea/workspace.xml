@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="45b9cd2a-16d9-4937-a877-6bb38d6186f1" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/DB_Automation_Framework.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/configurations/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/conftest.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pytest.ini" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sql/validations/customer_count.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sql/validations/customer_duplicate_email.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sql/validations/customer_null_check.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sql/validations/payment_orphan_customer.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/db/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/db/db_connections.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/db/query_runner.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/fixtures/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/fixtures/db_fixtures.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/utils/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/utils/assertions.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/utils/config_reader.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/utils/loggers.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_count.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_duplicates.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_mismatch.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_nulls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_orphan.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_regressions/test_customer_table.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_regressions/test_payment_table.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 8
+}]]></component>
+  <component name="ProjectId" id="38VaYlHT0vo8h7QVt2FgMePeMH0" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python tests.Python tests for tests.test_count.test_db_connection.executor": "Run",
+    "Python tests.pytest for tests.test_regressions.test_customer_table.test_customer_count_should_be_greater_than_0.executor": "Run",
+    "Python tests.pytest for tests.test_regressions.test_customer_table.test_customer_email_should_not_be_null.executor": "Run",
+    "Python tests.pytest for tests.test_regressions.test_customer_table.test_customer_email_should_not_have_duplicates.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
+  },
+  "keyToStringList": {
+    "com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File": [
+      "IgnoreLang"
+    ]
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\LENOVO\PycharmProjects\DB_Automation_Framework\src" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python tests.pytest for tests.test_regressions.test_customer_table.test_customer_email_should_not_have_duplicates">
+    <configuration name="Python tests for tests.test_count.test_db_connection" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="DB_Automation_Framework" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;tests.test_count.test_db_connection&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="pytest for tests.test_regressions.test_customer_table.test_customer_count_should_be_greater_than_0" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
+      <module name="DB_Automation_Framework" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;tests.test_regressions.test_customer_table.test_customer_count_should_be_greater_than_0&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="pytest for tests.test_regressions.test_customer_table.test_customer_email_should_not_be_null" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
+      <module name="DB_Automation_Framework" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;tests.test_regressions.test_customer_table.test_customer_email_should_not_be_null&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="pytest for tests.test_regressions.test_customer_table.test_customer_email_should_not_have_duplicates" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
+      <module name="DB_Automation_Framework" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;tests.test_regressions.test_customer_table.test_customer_email_should_not_have_duplicates&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python tests.pytest for tests.test_regressions.test_customer_table.test_customer_email_should_not_have_duplicates" />
+        <item itemvalue="Python tests.pytest for tests.test_regressions.test_customer_table.test_customer_email_should_not_be_null" />
+        <item itemvalue="Python tests.pytest for tests.test_regressions.test_customer_table.test_customer_count_should_be_greater_than_0" />
+        <item itemvalue="Python tests.Python tests for tests.test_count.test_db_connection" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-ce6832f46686-7b97d883f26b-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.25557.178" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="45b9cd2a-16d9-4937-a877-6bb38d6186f1" name="Changes" comment="" />
+      <created>1768887242325</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1768887242325</updated>
+    </task>
+    <servers />
+  </component>
+</project>
