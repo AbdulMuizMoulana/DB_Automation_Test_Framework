@@ -1,6 +1,5 @@
 import pytest
 from src.db.db_connections import DBClient
-# from configurations.config import get_db_config
 from src.utils.config_reader import load_config
 
 

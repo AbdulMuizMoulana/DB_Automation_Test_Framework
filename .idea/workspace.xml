@@ -5,7 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="45b9cd2a-16d9-4937-a877-6bb38d6186f1" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/sql/select/get_all_data_from_customer.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_smoke/test_customer_table.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/fixtures/db_fixtures.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/fixtures/db_fixtures.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -40,10 +43,11 @@
     "Python tests.pytest for tests.test_regressions.test_customer_table.test_customer_count_should_be_greater_than_0.executor": "Run",
     "Python tests.pytest for tests.test_regressions.test_customer_table.test_customer_email_should_not_be_null.executor": "Run",
     "Python tests.pytest for tests.test_regressions.test_customer_table.test_customer_email_should_not_have_duplicates.executor": "Run",
+    "Python tests.pytest for tests.test_smoke.test_custmer_table.test_customer_table.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "master",
     "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
   },
   "keyToStringList": {
@@ -57,7 +61,7 @@
       <recent name="C:\Users\LENOVO\PycharmProjects\DB_Automation_Framework\src" />
     </key>
   </component>
-  <component name="RunManager" selected="Python tests.pytest for tests.test_regressions.test_customer_table.test_customer_email_should_not_have_duplicates">
+  <component name="RunManager">
     <configuration name="Python tests for tests.test_count.test_db_connection" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
       <module name="DB_Automation_Framework" />
       <option name="ENV_FILES" value="" />
@@ -124,8 +128,26 @@
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
+    <configuration name="pytest for tests.test_smoke.test_customer_table.test_customer_table" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
+      <module name="DB_Automation_Framework" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;tests.test_smoke.test_customer_table.test_customer_table&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python tests.pytest for tests.test_smoke.test_customer_table.test_customer_table" />
         <item itemvalue="Python tests.pytest for tests.test_regressions.test_customer_table.test_customer_email_should_not_have_duplicates" />
         <item itemvalue="Python tests.pytest for tests.test_regressions.test_customer_table.test_customer_email_should_not_be_null" />
         <item itemvalue="Python tests.pytest for tests.test_regressions.test_customer_table.test_customer_count_should_be_greater_than_0" />
